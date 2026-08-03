@@ -35,8 +35,6 @@
 	<wp:base_site_url>https://web.ifrs.edu.br/</wp:base_site_url>
 	<wp:base_blog_url>https://web.ifrs.edu.br</wp:base_blog_url>
 
-		<wp:author><wp:author_id>1</wp:author_id><wp:author_login><![CDATA[ifrs]]></wp:author_login><wp:author_email><![CDATA[web@ifrs.edu.br]]></wp:author_email><wp:author_display_name><![CDATA[ifrs]]></wp:author_display_name><wp:author_first_name><![CDATA[]]></wp:author_first_name><wp:author_last_name><![CDATA[]]></wp:author_last_name></wp:author>
-
 		<wp:category>
 		<wp:term_id>1</wp:term_id>
 		<wp:category_nicename><![CDATA[geral]]></wp:category_nicename>
@@ -82,7 +80,7 @@
 	<link>https://web.ifrs.edu.br</link>
 	<width>32</width>
 	<height>32</height>
-</image> 
+</image>
 
 		<item>
 		<title><![CDATA[ifrs-favicon]]></title>
@@ -623,4 +621,3 @@
 							</item>
 				</channel>
 </rss>
-	
